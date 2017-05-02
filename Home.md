@@ -1,3 +1,4 @@
 Welcome to the raeidsaqur wiki!
 
-[[Finatechal_Header.png]]
+[!logo](https://github.com/raeidsaqur/raeidsaqur/blob/master/Finatechal_Header.png)
+
